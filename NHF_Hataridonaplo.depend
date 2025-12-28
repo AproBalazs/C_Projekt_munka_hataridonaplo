@@ -1,0 +1,76 @@
+# depslib dependency file v1.0
+1701967304 source:c:\code_blocks projects\nhf_hataridonaplo\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	"lista.h"
+	"listakezeles.h"
+	"menukezeles.h"
+	"fajlkezeles.h"
+	"datumkezeles.h"
+
+1670448042 c:\code_blocks projects\nhf_hataridonaplo\debugmalloc.h
+	<stdbool.h>
+	<stddef.h>
+	<stdlib.h>
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	<stdarg.h>
+	<process.h>
+	<unistd.h>
+
+1670956783 c:\code_blocks projects\nhf_hataridonaplo\struktura.h
+
+1670956675 source:c:\code_blocks projects\nhf_hataridonaplo\tombkezeles.c
+	<stdio.h>
+	<stdlib.h>
+	"struktura.h"
+	"tombkezeles.h"
+	"debugmalloc.h"
+
+1670614790 c:\code_blocks projects\nhf_hataridonaplo\tombkezeles.h
+
+1670610565 source:c:\code_blocks projects\nhf_hataridonaplo\menükezeles.c
+	<stdio.h>
+	"menükezeles.h"
+
+1670612396 c:\code_blocks projects\nhf_hataridonaplo\menükezeles.h
+
+1701942841 c:\code_blocks projects\nhf_hataridonaplo\fajlkezeles.h
+	"lista.h"
+
+1700927351 c:\code_blocks projects\nhf_hataridonaplo\datumkezeles.h
+	"lista.h"
+
+1700927238 source:c:\code_blocks projects\nhf_hataridonaplo\datumkezeles.c
+	<stdio.h>
+	<stdlib.h>
+	"datumkezeles.h"
+	"lista.h"
+
+1701942800 source:c:\code_blocks projects\nhf_hataridonaplo\fajlkezeles.c
+	<stdio.h>
+	<stdlib.h>
+	"fajlkezeles.h"
+	"lista.h"
+	"listakezeles.h"
+
+1670614808 c:\code_blocks projects\nhf_hataridonaplo\menukezeles.h
+
+1701005618 source:c:\code_blocks projects\nhf_hataridonaplo\menukezeles.c
+	<stdio.h>
+	"menukezeles.h"
+
+1701005103 c:\code_blocks projects\nhf_hataridonaplo\lista.h
+
+1701967327 c:\code_blocks projects\nhf_hataridonaplo\listakezeles.h
+
+1701966656 source:c:\code_blocks projects\nhf_hataridonaplo\listakezeles.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"listakezeles.h"
+	"debugmalloc.h"
+
